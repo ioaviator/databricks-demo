@@ -32,5 +32,5 @@ jobs:
       - uses: databricks/setup-cli@main
       - name: Deploy the bundle
         run: databricks bundle deploy -t dev
-       - name: Run the job
+      - name: Run the job
         run: databricks bundle run -t dev retail_pulse_job
